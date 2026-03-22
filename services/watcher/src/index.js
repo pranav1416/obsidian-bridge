@@ -44,11 +44,13 @@ async function removeFile(filePath) {
 // usePolling is required for WSL2: inotify events are not delivered for
 // files on Windows-mounted filesystems (/mnt/c/). Polling interval of 2s
 // balances CPU cost against indexing latency; the debounce absorbs bursts.
+// On macOS/Linux, leave USE_POLLING unset for native FSEvents/inotify.
+const usePolling = process.env.USE_POLLING === 'true';
 const watcher = chokidar.watch(`${VAULT_PATH}/**/*.md`, {
   ignoreInitial: false,
   persistent: true,
-  usePolling: true,
-  interval: 2000,
+  usePolling,
+  interval: usePolling ? 2000 : undefined,
 });
 
 watcher
