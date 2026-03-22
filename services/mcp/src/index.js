@@ -9,7 +9,7 @@ import { makeRestRouter } from './rest.js';
 import { createNote, readNote, updateNote, listNotes } from './tools/notes.js';
 import { searchNotes } from './tools/search.js';
 
-const PORT = 47821;
+const PORT = parseInt(process.env.MCP_PORT ?? 47821);
 const TOKEN = process.env.MCP_API_KEY;
 
 if (!TOKEN) {

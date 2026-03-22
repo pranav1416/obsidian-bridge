@@ -1,5 +1,5 @@
 // services/mcp/src/embedder.js
-const EMBEDDING_URL = 'http://localhost:47822/embed';
+const EMBEDDING_URL = `http://localhost:${process.env.EMBEDDING_PORT ?? 47822}/embed`;
 
 /**
  * Embed a single text string via the embedding service.

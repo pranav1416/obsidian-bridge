@@ -6,6 +6,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from sentence_transformers import SentenceTransformer
 import logging
+import os
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
@@ -46,4 +47,5 @@ def embed(request: EmbedRequest):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="127.0.0.1", port=47822)
+    port = int(os.getenv('EMBEDDING_PORT', '47822'))
+    uvicorn.run(app, host="127.0.0.1", port=port)

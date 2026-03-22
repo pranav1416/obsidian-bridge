@@ -2,7 +2,7 @@
 // Run once to create the obsidian_notes collection in Qdrant.
 // Safe to re-run — skips if collection already exists.
 
-const QDRANT_URL = 'http://localhost:47823';
+const QDRANT_URL = `http://localhost:${process.env.QDRANT_PORT ?? 47823}`;
 const COLLECTION = 'obsidian_notes';
 
 async function main() {

@@ -1,5 +1,5 @@
 // services/mcp/src/qdrant.js
-const QDRANT_URL = 'http://localhost:47823';
+const QDRANT_URL = `http://localhost:${process.env.QDRANT_PORT ?? 47823}`;
 const COLLECTION = 'obsidian_notes';
 
 /**

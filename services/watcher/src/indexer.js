@@ -2,8 +2,8 @@
 
 import crypto from 'crypto';
 
-const EMBEDDING_URL = 'http://localhost:47822/embed';
-const QDRANT_URL = 'http://localhost:47823';
+const EMBEDDING_URL = `http://localhost:${process.env.EMBEDDING_PORT ?? 47822}/embed`;
+const QDRANT_URL = `http://localhost:${process.env.QDRANT_PORT ?? 47823}`;
 const COLLECTION = 'obsidian_notes';
 
 function makeId(str) {
