@@ -1,0 +1,14 @@
+# Exclude nested node_modules and Python venvs from services
+**/node_modules
+**/.venv
+
+# Windows Zone.Identifier metadata files
+*.Zone.Identifier
+**/*.Zone.Identifier
+*:Zone.Identifier
+**/*:Zone.Identifier
+
+# Dev/internal files
+docs/
+project.md
+bin/test/

@@ -15,7 +15,12 @@
   "files": [
     "bin/cli.js",
     "bin/commands/",
-    "services/",
+    "services/embedding/server.py",
+    "services/embedding/requirements.txt",
+    "services/mcp/src/",
+    "services/mcp/package.json",
+    "services/watcher/src/",
+    "services/watcher/package.json",
     "scripts/",
     "docker-compose.yml",
     "ecosystem.config.cjs",
