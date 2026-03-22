@@ -19,3 +19,8 @@ logs/
 
 # Personal project notes
 project.md
+
+# AI assistant files
+CLAUDE.md
+docs/superpowers/
+.claude/
