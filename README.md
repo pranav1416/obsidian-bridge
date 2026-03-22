@@ -1,4 +1,4 @@
-# obsidian-ai-bridge
+# obsidian-bridge
 
 Connect your Obsidian vault to AI assistants — Claude, ChatGPT, or any MCP-compatible client — with semantic search, remote access via Tailscale, and automatic indexing as you write.
 
@@ -56,8 +56,8 @@ Obsidian Vault (Markdown files)
 ### 1. Clone and configure
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/obsidian-ai-bridge.git
-cd obsidian-ai-bridge
+git clone https://github.com/YOUR_USERNAME/obsidian-bridge.git
+cd obsidian-bridge
 cp .env.example .env
 ```
 
@@ -326,7 +326,7 @@ cd services/embedding && source .venv/bin/activate && pytest test_server.py -v
 ## Project structure
 
 ```
-obsidian-ai-bridge/
+obsidian-bridge/
 ├── docker-compose.yml          # Qdrant
 ├── ecosystem.config.cjs        # pm2 process definitions
 ├── .env.example                # Configuration template
