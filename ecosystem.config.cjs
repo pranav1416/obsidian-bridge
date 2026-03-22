@@ -21,7 +21,7 @@ module.exports = {
     {
       name: 'watcher',
       cwd: path.join(__dirname, 'services', 'watcher'),
-      script: 'src/index.js',
+      script: path.join(__dirname, 'services', 'watcher', 'src', 'index.js'),
       interpreter: 'node',
       env: {
         VAULT_PATH: process.env.VAULT_PATH,
@@ -34,7 +34,7 @@ module.exports = {
     {
       name: 'mcp-server',
       cwd: path.join(__dirname, 'services', 'mcp'),
-      script: 'src/index.js',
+      script: path.join(__dirname, 'services', 'mcp', 'src', 'index.js'),
       interpreter: 'node',
       env: {
         MCP_API_KEY: process.env.MCP_API_KEY,
