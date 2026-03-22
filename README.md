@@ -2,6 +2,18 @@
 
 Connect your Obsidian vault to AI assistants — Claude, ChatGPT, or any MCP-compatible client — with semantic search, remote access via Tailscale, and automatic indexing as you write.
 
+## Quickstart
+
+```bash
+npx obsidian-bridge init
+```
+
+This installs everything: clones the repo, sets up config, starts all services with pm2. Requires Node.js 20.6+, Docker, and pm2 (`npm install -g pm2`).
+
+For detailed setup, manual install steps, and ChatGPT integration, see the sections below.
+
+---
+
 ## What it does
 
 - **Semantic search** across your vault using sentence embeddings (all-MiniLM-L6-v2 + Qdrant)
@@ -51,7 +63,7 @@ Obsidian Vault (Markdown files)
 | pm2 | `npm install -g pm2` | `npm install -g pm2` |
 | Tailscale (optional, for remote access) | [tailscale.com](https://tailscale.com) | [tailscale.com](https://tailscale.com) |
 
-## Setup
+## Manual Setup
 
 ### 1. Clone and configure
 
